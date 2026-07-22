@@ -1,5 +1,3 @@
-# Asian_Option_Pricing
-Pricing of an Asian Option - Brent Oil
 # Pricing Asian options on commodity futures
 
 Pricing an arithmetic average-price option (Asian option) on a commodity futures,
